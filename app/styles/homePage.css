@@ -1,0 +1,24 @@
+#page-title {
+  font-family: "Lucida Console", Courier, monospace; font-size: 20pt;
+}
+#nav-title {
+  font-family: "Lucida Console", Courier, monospace; font-size: 20pt;
+}
+#map{
+  float: center;
+  height:910px;
+  width: 100%;
+}
+th{
+    font-size: 20pt;
+    text-align: left;
+}
+td{
+    font-size: 20pt;
+    text-align: left;
+}
+table{
+  width: 100%;
+  text-align: left;
+  padding-bottom: 5px;
+}
